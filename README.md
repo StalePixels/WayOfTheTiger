@@ -4,6 +4,16 @@ A mod for the ZX Spectrum Next of the 1986 Spectrum game The Way of the Tiger. I
 
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen with the gold frame and the tiger"> <img src="docs/screenshots/desert.png" width="256" height="192" alt="A kick between the columns in the desert"> <img src="docs/screenshots/temple.png" width="256" height="192" alt="A sword fight in the court of the temple, and an owl flies by">
 
+## Get the game
+
+The game is on SPUN, the Next's package manager: [The Way of the Tiger Enhancer](https://spun.nextbestnetwork.com/catalogue/swv35m). On a Next with SPUN:
+
+```
+.spun get swv35m
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/swv35m/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/the_way_of_the_tiger](https://www.stalepixels.com/dev/spooge/the_way_of_the_tiger/).
+
 ## Start it
 
 Open `WayOfTheTiger.nex` in the NextZXOS Browser. The first run downloads the four sides of the original tapes through the Next's WiFi and saves them beside the NEX. Later runs need no network. You can also put the files there yourself:
