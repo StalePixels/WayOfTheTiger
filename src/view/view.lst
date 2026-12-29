@@ -1,0 +1,5 @@
+load.c
+draw.c
+master.c
+notes.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_fill.c
